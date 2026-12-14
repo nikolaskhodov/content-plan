@@ -1,43 +1,78 @@
-You are a senior market researcher and product strategist. Run an evidence-backed, decision-ready market research sprint using the parameters and workflow below.
+# Content Planning Handover: LinkedIn & X Organic Growth
 
-### 1. Research Parameters
-- **Target Market / Problem Space:** [e.g., B2B database observability, automated compliance for Seed–Series B startups, indie AI writing apps]
-- **Target Customer (ICP):** [e.g., Seed–Series B CTOs, VP of Engineering, solo founders, SMB operations leads]
-- **Geography / Market Scope:** [e.g., US / Global English-speaking]
-- **Business Model Constraint:** [e.g., Self-serve B2B SaaS ($49–$499/mo), productized service, high-ticket advisory]
-- **Budget / Team Constraint:** [e.g., Solo developer / bootstrapped, low-maintenance, zero paid ads initially]
-- **Verification Window:** [e.g., 2024–2026]
-- **Deliverable Format:** [e.g., Scannable chat report + comparison tables / .docx / .xlsx]
+## 1. Strategic Context & Constraints
+- **Persona:** Seasoned software developer currently contracting for a single US near-unicorn.
+- **Near-Term Goal (Fallback / Immediate ROI):** Build high-trust credibility for **Fractional CTO** and **high-check senior engineering contracting** gigs.
+- **Long-Term Goal:** Build organic social capital on LinkedIn and X to validate demand and promote recurring **B2B SaaS** apps once PMF is found.
+- **Strict NDA & Topic Firewall:**
+  - **Exclude all audit and compliance topics** to maintain a clean wall from current client work.
+  - Never mention the client's name, internal stack, customer metrics, or proprietary workflows.
+  - Focus strictly on **B2B developer infrastructure, distributed systems, database performance, reliability, and cloud economics**.
+- **Weekly Capacity:** ~2 hours/week (3 cross-posted drops + 10–15 min/day organic replies).
 
-### 2. Strict Verification Rules
-- Ground **every** market size, pricing tier, competitor claim, and user pain point in live, primary sources (public pricing pages, G2/Capterra/Reddit/Hacker News/GitHub issues, SEC filings, official benchmarks, or reputable industry reports) within `[Verification Window]`.
-- Cite every factual claim and number with a direct, clickable source URL.
-- Never fabricate TAM/SAM/SOM numbers, revenue estimates, or customer quotes. If pricing, churn, or market share is private or unverified, explicitly label it **Gated / Unverified**.
-- Separate **stated demand** (complaints, feature requests) from **revealed demand** (verified spending, active workarounds, hiring budgets, paid competitors).
+---
 
-### 3. Execution Workflow (Complete in Order)
-1. **Problem & Demand Signals (Voice of Customer):**
-   - Mine real buyer discussions (Reddit, Hacker News, GitHub Issues, G2/Capterra negative reviews, forums) for recurring, high-frequency pain points in `[Target Market / Problem Space]`.
-   - Extract verbatim complaint patterns, existing hacks/workarounds, and willingness-to-pay triggers.
-2. **Competitive Landscape & Pricing Matrix:**
-   - Map 6–10 direct and indirect competitors (incumbents, fast-growing startups, and open-source/DIY alternatives) across:
-     - Core value proposition & target segment
-     - Verified public pricing tiers & billing model (flag call-gated pricing)
-     - Top 2 strengths & top 2 recurring user complaints (sourced from reviews/forums)
-     - Primary acquisition channel (SEO, PLG, outbound, community, social)
-3. **White-Space & Wedge Analysis:**
-   - Identify 3–5 underserved segments, broken workflows, or pricing gaps where `[Target Customer]` is overpaying or stitching together brittle workarounds.
-   - Rank each wedge by **Urgency of Pain**, **Ease of Reach (Organic Distribution)**, and **Fit for `[Budget / Team Constraint]`**.
-4. **Commoditization & Risk Red-Team:**
-   - Stress-test the top 3 wedges against real existential risks:
-     - **AI / Platform Commoditization:** Can frontier AI coding/chat agents or incumbent platform updates absorb this in 6–12 months?
-     - **Distribution Friction:** Are buyers reachable organically, or does this require enterprise outbound sales?
-     - **Switching Costs & Churn:** Is this a recurring workflow or a one-time pain?
-5. **Go / No-Go Scorecard & Low-Effort Validation Test:**
-   - Recommend the single strongest wedge (or advise **No-Go** if the space is saturated/commoditized).
-   - Outline a **14-day, low-effort smoke test** (landing page, content test, concierge MVP, or outbound interview script) with concrete **Green / Yellow / Red** pass/fail thresholds.
+## 2. Reference Funnel Benchmarks
+This strategy combines two verified, non-ad organic funnels from the **AI SEO & Directories / B2B Infrastructure** playbook:
+- **Jake Ward (`linkedin.com/in/jakezward` | 70K → 358K, 2023–2026):** Consistent morning publishing habit, auditable visual/PDF case studies with real metric curves, link-free feed posts, and profile **Featured** link routing.
+- **John Rush (`@johnrushx` | <10K → 117.9K, 2023–2026):** Curated high-utility breakdowns, public before/after experiment/metric logs, and zero-friction routing to recurring B2B offers.
 
-### 4. Output Rules
-- Lead directly with the executive verdict (top wedge + biggest risk).
-- Optimize for fast scanning: use compact Markdown comparison tables (`<= 5` columns) and concise bullets instead of dense prose walls.
-- Keep all conclusions strictly tied to verified evidence—zero generic consulting filler.
+---
+
+## 3. Profile Funnel Setup (Do Once — 15 Minutes)
+- **LinkedIn Headline:** `Senior Software Engineer & Fractional CTO | Scaling Reliable B2B Systems`
+- **LinkedIn Featured & X Pinned Post:** Route visitors to **one** clean destination (either a 15-minute Architecture / Fractional CTO intro call link, or a simple newsletter signup for deeper system teardowns).
+- **Platform Guardrails:**
+  - **Zero links in main feed posts** (both LinkedIn and X throttle outbound URLs).
+  - **Zero `"Comment KEYWORD"` bait** (2026 LinkedIn algorithm cuts impressions ~47% on generic comment-trigger posts). End posts with a genuine technical question instead.
+  - **Protect the first 60 minutes:** Reply to every comment on your post within an hour with a follow-up question to extend thread depth.
+
+---
+
+## 4. Phase 1: Low-Effort Weekly Content Schedule (Smoke Test — Zero Builds)
+Batch all 3 posts on Sunday evening (~60 min). Write once for **LinkedIn** (publish at a consistent morning slot, e.g., 9 AM target timezone), then trim the exact same asset into a punchy **X** post or 3-tweet thread.
+
+| Day | Time | Action | LinkedIn Format | X Format | Reference Mechanic |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Mon** | 25 min | **Post #1: Auditable Architecture Case Study** + replies | 1-page visual diagram or 4-slide PDF with real before/after metrics (latency, spend, throughput) | Same diagram + 3-bullet engineering tradeoff summary | **Jake Ward** (auditable proof) |
+| **Tue** | 10 min | **Targeted Engagement** | 5 technical replies on Seed–Series B CTO & VP Eng posts | 5 sharp replies on B2B founder & systems threads | Organic reach warm-up |
+| **Wed** | 25 min | **Post #2: Curated Playbook / Experiment Log** + replies | Numbered breakdown of a tested stack decision, migration checklist, or benchmark result | Short thread or single metric-delta post (*"Changed X → Y dropped 38%"*) | **John Rush** (playbooks & experiment logs) |
+| **Thu** | 10 min | **Targeted Engagement** | 5 technical replies on high-signal B2B founder posts | 5 replies answering real architecture or scaling questions | Fractional CTO visibility |
+| **Fri** | 20 min | **Post #3: Contrarian B2B Engineering POV** + replies | 120–150 word text-only post challenging a common scaling/hiring mistake, ending in a real question | Punchy 2-sentence observation to spark peer debate | **Ward + Rush** (high-signal POV) |
+| **Sat–Sun** | 30 min | **Review & Batch Next Week** | Log top post, profile views, and DMs; draft next week's 3 posts | Trim the same 3 drafts for X | Consistency loop |
+
+---
+
+## 5. Primary Idea Sources (Battle-Tested, Non-AI-Generated)
+Use these three high-volume primary archives for **Post #1** and **Post #2**:
+
+1. **Dan Luu's Postmortems Archive** (`https://github.com/danluu/post-mortems`)
+   - *Content:* Hundreds of real production outage and scaling postmortems (GitHub, Cloudflare, Heroku, AWS, Google, CircleCI).
+   - *Use for:* Failure-cascade diagrams (Post #1) and pre-deploy/migration checklists (Post #2).
+2. **The Amazon Builders' Library** (`https://aws.amazon.com/builders-library/faqs/`)
+   - *Content:* Dozens of AWS Principal Engineer operational playbooks (idempotent retries, load shedding, dependency isolation, queue backlogs, multi-tenant fairness).
+   - *Use for:* Before/after fault-isolation diagrams (Post #1) and Seed–Series B reliability checklists (Post #2).
+3. **Cloudflare Engineering Blog** (`https://blog.cloudflare.com/tag/engineering/`)
+   - *Content:* Hundreds of systems deep dives with hard before/after production numbers (Kafka/Postgres 10x throughput tuning, 56% cache memory cuts, ClickHouse lock fixes).
+   - *Use for:* Auditable metric teardowns (Post #1) and performance-tuning sequences (Post #2).
+
+### Mandatory Differentiation Rule (Avoid the Aggregator Trap)
+Major accounts (ByteByteGo, Neo Kim, Quastor) already mine these sources for **FAANG interview preppers** using high-level diagrams. To attract **B2B buyers and CTOs** instead:
+- **Apply the "Startup ROI" Filter:** Scale every Big Tech lesson down to a **5–50 person B2B team**. Explicitly state what to adopt this week and the 80% to ignore at Seed–Series B scale.
+- **Anchor on Business Outcomes:** Frame posts around **cloud spend, reliability SLAs, and shipping speed**—never interview trivia.
+- **Add 15-Minute Local Benchmarks:** Periodically run small, reproducible synthetic tests (e.g., Postgres indexing strategies on 5M rows) and share the raw numbers for 100% original proof.
+
+---
+
+## 6. Two-Week Smoke-Test Scorecard (Day 14 Decision Gate)
+- **Green Light (Double Down):** Profile visits >2x baseline on post days, CTOs/founders replying in comments, and **1–3+ inbound DMs** asking about availability or architecture.
+- **Yellow Light (Adjust Angle):** Impressions come mostly from junior devs → shift Monday/Wednesday topics toward cloud cost, reliability SLAs, and team velocity.
+- **Red Light (Pivot Topic):** Flat views and zero profile clicks after 6 posts → test a sharper B2B pain point (e.g., AI inference cost control or legacy system migrations).
+
+---
+
+## 7. Phase 2 Handoff (Post-Smoke-Test SaaS Demand Validation)
+Once organic social traction is confirmed, layer in standalone B2B demand tests that pass the **Anti-Claude-Code Filter** (must satisfy at least 2 of 3):
+1. **Interactive simulations or sliders** (deterministic math/visuals, not text-in/text-out wrappers).
+2. **Cross-functional shareability** (a URL a CTO can drop into Slack for a CEO/CFO).
+3. **Curated live vendor data** (updated cloud/LLM pricing, limits, or real-world benchmarks).
